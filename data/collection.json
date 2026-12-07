@@ -9822,13 +9822,13 @@
       "id": "e2b9628e-6f44-41e3-89c0-d56b385802e1",
       "title": "Muv-Luv photonflowers*",
       "section": "games",
-      "status": "playing",
+      "status": "completed",
       "platform": "PC",
-      "startedOn": "",
-      "completedOn": "",
+      "startedOn": "2020-07-03",
+      "completedOn": "2026-11-19",
       "playedStorefront": "",
       "playtime": "16:00:00",
-      "rating": null,
+      "rating": 7,
       "notes": "",
       "sources": {
         "igdb": "https://www.igdb.com/games/muv-luv-photonflowers-star"
@@ -10090,7 +10090,7 @@
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
-      "playtime": "50:00:00",
+      "playtime": "130:00:00",
       "rating": null,
       "notes": "",
       "sources": {
@@ -14937,13 +14937,13 @@
       "id": "47eab295-8094-4d87-9827-86f06e08637d",
       "title": "SeaBed",
       "section": "games",
-      "status": "backlog",
-      "platform": "",
-      "startedOn": "",
-      "completedOn": "",
+      "status": "completed",
+      "platform": "Nintendo Switch 2",
+      "startedOn": "2026-11-09",
+      "completedOn": "2026-11-16",
       "playedStorefront": "",
-      "playtime": "",
-      "rating": null,
+      "playtime": "15:00:00",
+      "rating": 8,
       "notes": "",
       "sources": {},
       "cover": {
@@ -15221,13 +15221,13 @@
       "id": "f2dfe9a6-3db3-4c14-84ed-e545b70b060d",
       "title": "Stella of the End",
       "section": "games",
-      "status": "backlog",
-      "platform": "",
-      "startedOn": "",
-      "completedOn": "",
+      "status": "completed",
+      "platform": "Nintendo Switch 2",
+      "startedOn": "2026-11-16",
+      "completedOn": "2026-11-17",
       "playedStorefront": "",
-      "playtime": "",
-      "rating": null,
+      "playtime": "7:00:00",
+      "rating": 6,
       "notes": "",
       "sources": {},
       "cover": {
@@ -15505,13 +15505,13 @@
       "id": "3f0f3be1-fb8b-43ac-921b-1cb3a14bdd40",
       "title": "Yohane the Parhelion: Blaze in the Deepblue",
       "section": "games",
-      "status": "backlog",
-      "platform": "",
-      "startedOn": "",
-      "completedOn": "",
+      "status": "completed",
+      "platform": "Nintendo Switch 2",
+      "startedOn": "2026-11-19",
+      "completedOn": "2026-11-20",
       "playedStorefront": "",
-      "playtime": "",
-      "rating": null,
+      "playtime": "7:00:00",
+      "rating": 5,
       "notes": "",
       "sources": {},
       "cover": {
@@ -25848,6 +25848,443 @@
             "url": "https://vndb.org/v32789"
           }
         ]
+      }
+    },
+    {
+      "id": "cad19787-4ea4-44e5-a625-d3b1de4c086c",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Radiant Historia: Perfect Chronology — Perfect Edition",
+      "editionType": "limited",
+      "platform": "Nintendo 3DS",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "8f32b249-21ea-44e7-9641-669f2dd3b994",
+          "label": "Radiant Historia: Perfect Chronology",
+          "sourceUrl": "https://www.igdb.com/games/radiant-historia-perfect-chronology"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-27958-54b5d2c677d8.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "27958",
+          "title": "Radiant Historia: Perfect Chronology",
+          "url": "https://www.igdb.com/games/radiant-historia-perfect-chronology",
+          "summary": "Unlock the time traveling power of the White Chronicle once again in Radiant Historia: Perfect Chronology. This beloved classic is an expanded from the original game and contains a a lot of added gameplay/story content, updated presentation, and new ways to experience the adventure!",
+          "released": "2017-06-29",
+          "developers": [
+            "Atlus"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Adventure"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-27958-54b5d2c677d8.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-09-28T16:23:11.554Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "ca142136-b4e8-4dc4-ab86-4335704f408b",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Blue Reflection Quartet — Special Collection Box",
+      "editionType": "limited",
+      "platform": "Nintendo Switch",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "d4b2b4c9-02d3-4082-9801-5120d30bfabf",
+          "label": "Blue Reflection Quartet",
+          "sourceUrl": "https://www.igdb.com/games/blue-reflection-quartet"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-396199-7fed838e7941.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "396199",
+          "title": "Blue Reflection Quartet",
+          "url": "https://www.igdb.com/games/blue-reflection-quartet",
+          "summary": "Cosmos converge, into one light. The emotional stories of magical Reflectors and the bonds they form. The entire BLUE REFLECTION series combined into one!",
+          "released": "2026-07-30",
+          "developers": [
+            "Gust",
+            "Koei Tecmo"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Adventure"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-396199-7fed838e7941.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-10-10T08:49:30.161Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "9f36810e-4dec-43da-8fee-387c2f68840b",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Kono Yo no Hate de Koi o Utau Shoujo YU-NO — Limited Edition",
+      "editionType": "limited",
+      "platform": "PlayStation Vita",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "https://vndb.org/r46646",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "Kono Yo no Hate de Koi o Utau Shoujo YU-NO",
+          "sourceUrl": "https://vndb.org/r46646"
+        }
+      ],
+      "cover": null,
+      "metadata": null
+    },
+    {
+      "id": "4173c802-9259-4e44-97b6-bd85edc123b0",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "The Legend of Heroes: Trails from Zero — Zero no Kiseki Evolution — Limited Edition",
+      "editionType": "limited",
+      "platform": "PlayStation Vita",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "9ef75a48-3c60-45a4-a53e-bf2efbc2c543",
+          "label": "The Legend of Heroes: Trails from Zero",
+          "sourceUrl": "https://www.igdb.com/games/the-legend-of-heroes-trails-from-zero"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-23322-84c92e500c4b.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "23322",
+          "title": "The Legend of Heroes: Trails from Zero",
+          "url": "https://www.igdb.com/games/the-legend-of-heroes-trails-from-zero",
+          "summary": "The Legend of Heroes: Trails from Zero is the fourth installment in the main Trails series, serving as a direct sequel to the events of the Liberl arc and the beginning to the Crossbell arc. The game follows Lloyd Bannings and his colleagues Elie MacDowell, Randy Orlando, and Tio Plato. The four form the Special Support Section, a newly formed department of the Crossbell police in a city-state located between two great powers fighting for control over it.",
+          "released": "2020-04-23",
+          "developers": [
+            "Nihon Falcom",
+            "NIS America"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Turn-based strategy (TBS)"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-23322-84c92e500c4b.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-09-28T16:23:46.364Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "0629c932-765e-4396-b22e-5770548097e4",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Star Melody: Yumemi Dreamer — Limited Edition",
+      "editionType": "limited",
+      "platform": "Nintendo Switch",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "https://vndb.org/r86808",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "Star Melody: Yumemi Dreamer",
+          "sourceUrl": "https://vndb.org/r86808"
+        }
+      ],
+      "cover": {
+        "src": "assets/vndb-v32559-9e0aae096020.jpg",
+        "publish": true,
+        "origin": "vndb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": null,
+        "vndb": {
+          "id": "v32559",
+          "title": "Star Melody: Yumemi Dreamer",
+          "url": "https://vndb.org/v32559",
+          "summary": "Yumemi Nanahoshi is an ordinary middle school student who lives in the small suburban seaside town Hoshimaki.\n\nHowever, one day a creature named Kirara—the princess of Little Star, a planet destroyed by a monster called Muma—appeared before the ordinary Yumemi.\n\nMuma—who manipulates nightmares to devour people’s souls—followed Kirara to Earth in pursuit of her.\n\nTo save everyone, Yumemi must become a “Dreamer” and defeat Muma with “Purification Songs”! With the support of her childhood friend Kanato, Yumemi becomes a Dreamer and continues to fight against Muma.\n\nTo protect the peace on earth. And to protect everyone’s dreams!\n\n[from [url=https://www.gematsu.com/games/star-melody-yumemi-dreamer]Gematsu[/url]]",
+          "released": "2021-11-11",
+          "developers": [
+            "Kogado Studio, Inc.",
+            "Kuroneko-san Team"
+          ],
+          "genres": [
+            "Visual novel"
+          ],
+          "safety": "safe",
+          "cover": "assets/vndb-v32559-9e0aae096020.jpg"
+        },
+        "coverPolicy": "safe",
+        "fetchedAt": "2026-12-07T16:19:37.334Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "552d20e4-3c49-4d2b-bc98-341712397988",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Medabots Card Robattle RB — Deluxe Edition",
+      "editionType": "limited",
+      "platform": "Nintendo Switch",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "Medabots Card Robattle RB",
+          "sourceUrl": ""
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-390961-75ce535a7873.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "390961",
+          "title": "Medabots Card Robattle RB",
+          "url": "https://www.igdb.com/games/medabots-card-robattle-rb",
+          "summary": "A new Robattle where ingenuity and strategy collide is about to begin!\n\nThe history and excitement built up by Medafighters.\n\nThat story now begins anew as a card game.",
+          "released": "2026-06-25",
+          "developers": [
+            "Imagineer"
+          ],
+          "genres": [
+            "Card & Board Game"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-390961-75ce535a7873.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-12-07T16:19:38.901Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "e071a68a-c578-42f7-b2b4-b2458002b834",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Touhou Gensou Mahjong — Limited Edition",
+      "editionType": "limited",
+      "platform": "Nintendo Switch",
+      "region": "Japan",
+      "language": "Japanese",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "Touhou Gensou Mahjong",
+          "sourceUrl": ""
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-117744-bacbd92fef6a.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "117744",
+          "title": "Touhou Gensou Mahjong",
+          "url": "https://www.igdb.com/games/touhou-gensou-mahjong",
+          "summary": "From serious battles to extreme chaos, a great Mahjong battle is about to begin! A big Mahjong battle has begun, with more than 120 characters from over 20 titles of Touhou Project, with over 150 artists!",
+          "released": "2020-01-30",
+          "developers": [
+            "D.N.A. Softwares"
+          ],
+          "genres": [
+            "Simulator",
+            "Sport",
+            "Strategy",
+            "Indie",
+            "Card & Board Game"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-117744-bacbd92fef6a.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-12-07T16:19:40.461Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "4f93de71-8e36-47d0-b21a-90fa8be8e24d",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Xenoblade Chronicles: Definitive Edition — Nintendo Switch 2 Edition",
+      "editionType": "standard",
+      "platform": "Nintendo Switch 2",
+      "region": "",
+      "language": "",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "9ce8a9e4-d396-46e3-910c-8ef0b6dfc220",
+          "label": "Xenoblade Chronicles: Definitive Edition",
+          "sourceUrl": "https://www.igdb.com/games/xenoblade-chronicles-definitive-edition"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-122238-a8b947ab31d0.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "122238",
+          "title": "Xenoblade Chronicles: Definitive Edition",
+          "url": "https://www.igdb.com/games/xenoblade-chronicles-definitive-edition",
+          "summary": "Discover the origins of Shulk as he and his companions clash against a seemingly-unstoppable mechanical menace. Wield a future-seeing blade, chain together attacks, and carefully position your party members in strategic, real-time combat as you journey across a massive world.",
+          "released": "2020-05-29",
+          "developers": [
+            "Monolith Soft",
+            "Nintendo"
+          ],
+          "genres": [
+            "Real Time Strategy (RTS)",
+            "Role-playing (RPG)"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-122238-a8b947ab31d0.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-09-28T16:24:51.051Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "867fddde-763b-4db8-9dc5-335241a7454a",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Xenoblade Chronicles 2 — Nintendo Switch 2 Edition",
+      "editionType": "standard",
+      "platform": "Nintendo Switch 2",
+      "region": "",
+      "language": "",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "cc9b6d7a-3479-411a-a96a-93d5b685e5a2",
+          "label": "Xenoblade Chronicles 2",
+          "sourceUrl": "https://www.igdb.com/games/xenoblade-chronicles-2"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-26766-d6f82f4d3270.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "26766",
+          "title": "Xenoblade Chronicles 2",
+          "url": "https://www.igdb.com/games/xenoblade-chronicles-2",
+          "summary": "The next adventure is on the Nintendo Switch console set on the backs of colossal, living Titans. Discover each Titan's diverse regions, culture, wildlife, equipment, and hidden secrets. Find, bond with, and command weaponized life forms known as Blades to earn abilities and enhance them. Uncover the history of Alrest and the mystery of its endless ocean of clouds.",
+          "released": "2017-12-01",
+          "developers": [
+            "Nintendo",
+            "Monolith Soft"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Adventure"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-26766-d6f82f4d3270.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-09-28T16:24:39.437Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
       }
     }
   ]

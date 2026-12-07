@@ -30,3 +30,4 @@
 .profile-identity{display:flex;align-items:center;gap:22px}.profile-avatar{width:96px;height:96px;object-fit:cover;border-radius:50%;flex-shrink:0}#profile-picture-preview{margin:16px 0}@media(max-width:440px){.profile-avatar{width:70px;height:70px}.profile-identity{gap:14px}}
 
 #profile-editor .dialog-top{position:sticky;top:0;z-index:3;background:var(--bg)}
+.partial-date{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px}.partial-date select{min-width:0;width:100%}

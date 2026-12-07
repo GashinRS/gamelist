@@ -36,6 +36,7 @@ export function cleanMetadata(m) {
 }
 export function normalizeDate(value) {
   const s = string(value, 10).replace(/-00-00$/, '').replace(/-00$/, '');
+  if (/^[1-9]\d{3}--(?:0[1-9]|[12]\d|3[01])$/.test(s)) return s;
   if (!/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(s) || s.startsWith('0000')) return '';
   const [year, month, day] = s.split('-').map(Number);
   if (month != null && (month < 1 || month > 12)) return '';

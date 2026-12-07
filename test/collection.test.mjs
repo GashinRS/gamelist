@@ -9,6 +9,19 @@ import { statistics, playtimeSeconds, physicalStatistics } from '../web/profile.
 import { physicalCopies, editionGroup, ownershipBadges } from '../web/physical.js';
 import { existingPlatforms, bindPlatformPicker } from '../web/platform-picker.js';
 import { removeBacklogGame } from '../scripts/backlog.mjs';
+import { dateValue } from '../web/date-picker.js';
+
+test('date selectors preserve optional month and day through validation', () => {
+  for (const [parts,expected] of [
+    [['2026','',''],'2026'], [['2026','12',''],'2026-12'],
+    [['2026','12','07'],'2026-12-07'], [['2026','','07'],'2026--07'],
+    [['','',''],'']
+  ]) {
+    assert.equal(dateValue(...parts),expected);
+    assert.equal(normalizeDate(expected),expected);
+  }
+  assert.equal(normalizeDate('2026--32'),'');
+});
 
 test('removing backlog history preserves linked editions, standalone copies and shared covers', () => {
   const cover={src:'assets/cover.jpg',publish:true,origin:'manual'};
