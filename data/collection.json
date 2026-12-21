@@ -10085,14 +10085,14 @@
       "id": "65cec0f4-e105-4d0e-842e-7c49e2eae9a1",
       "title": "Fire Emblem: Fortune’s Weave",
       "section": "games",
-      "status": "playing",
+      "status": "completed",
       "platform": "Nintendo Switch 2",
-      "startedOn": "",
-      "completedOn": "",
+      "startedOn": "2026-09-17",
+      "completedOn": "2026-12-21",
       "playedStorefront": "",
-      "playtime": "130:00:00",
-      "rating": null,
-      "notes": "",
+      "playtime": "163:00:00",
+      "rating": 5,
+      "notes": "This game is way too long for its own good, and a lot of the mechanics are just not well thought out at all or feel like they are designed to waste your time. Dungeons for example make 0 sense because even on hard/classic you can auto all of them and win everything even when underleveled. Hitting crates and stones to get upgrade materials should not be a thing, it's the most menial task ever and serves no purpose other than to waste your time. \n\nThe part 2s are stupid too because there is like 0 reason for the game to need you to play it 4 times if you don't want to get rekt by the horrible auto level stats, other than to waste like 10-20 hours of your time. Part 1s should have had more things that you can skip too because it got repetitive really fast, having to do the exact same things on the map 4 times.\n\nThe game is also way too easy. Throughout my time playing this game I have pretty much not used combat arts at all because they were never necessary and would add more time needed to gather materials from dungeons to repair the weapons. The only exception was in part 2 where they auto repair your weapons for you. The blaze arts are also just useless due to how easy the game is, I never really used any of them except for Dietrich's free movement. In part 1 you can auto battle clear a lot of stages and in part 3 Eshmel is way too overtuned. Part 3 design is also kinda stupid because of every enemy having the underworld boon so suddenly swords become the best weapon because for them reason they are the only weapon type to have a weapon effective against undead. Offensive magic is also mostly useless because you can't refine them and have limited uses. The worst part about this is that the dark magic master class (Druid) even takes away your ability to use light magic so you can't even use those mages for support anymore. English localization is also a bit weird, they renamed all months for no reason and changed some names like Bonaparte to Bonaventure, Mahamadu to Mahadu, and in general it felt like the localizers were given a bit too much creative freedom. \n\n\nThat said the soundtrack and character designs in this game are stellar. Most of the part 3 gameplay was relatively fun too, only ruined by the fact that you once again have to redo all these time wasting dungeons if you want to your characters and get materials for reforging weapons. But the fact that you get to control so many teams at once was great and felt like you were actually controlling an army. It is a shame though that the story is non existent in part 3 and pretty much all character arcs are already over in part 1. \n",
       "sources": {
         "igdb": "https://www.igdb.com/games/fire-emblem-fortunes-weave"
       },
@@ -17859,20 +17859,20 @@
       "id": "photo-20260929-41",
       "format": "physical",
       "ownership": "owned",
-      "edition": "SeaBed",
-      "editionType": "standard",
+      "edition": "SeaBed — Limited Edition",
+      "editionType": "limited",
       "platform": "Nintendo Switch",
       "region": "",
       "language": "",
       "storefront": "",
-      "releaseUrl": "",
-      "notes": "",
+      "releaseUrl": "https://www.eastasiasoft.com/games/SeaBed",
+      "notes": "Box contents:\n• Game cartridge\n• Full-color printed manual\n• Original soundtrack CD\n• Postcard set\n• Individually numbered collector’s certificate\n• Collector’s box",
       "photos": [],
       "contents": [
         {
           "gameId": "47eab295-8094-4d87-9827-86f06e08637d",
           "label": "SeaBed",
-          "sourceUrl": "https://vndb.org/r83467"
+          "sourceUrl": "https://vndb.org/v19273"
         }
       ],
       "cover": {

@@ -36,6 +36,13 @@ const server = http.createServer(async (req, res) => {
       writing = true;
       try {
         const input = await body(req);
+        if (pathname === '/api/remove-edition') {
+          const collection = await load();
+          const index = collection.bundles.findIndex(b => b.id === input.id);
+          if (index < 0) return send(400, {error:'Physical edition no longer exists.'});
+          collection.bundles.splice(index, 1);
+          return send(200, await save(collection));
+        }
         if (pathname === '/api/remove-backlog') return send(200, await save(removeBacklogGame(await load(), input.id)));
         if (pathname === '/api/physical-backlog') {
           const collection=await load();

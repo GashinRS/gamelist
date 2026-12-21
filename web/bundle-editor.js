@@ -1,5 +1,5 @@
 import { platformOptions, bindPlatformPicker } from './platform-picker.js';
-export function createBundleEditor({getData,save,upload,fetchCover,esc}) {
+export function createBundleEditor({getData,save,remove,upload,fetchCover,esc}) {
   const dialog=document.createElement('dialog');dialog.id='bundle-editor';document.body.append(dialog);
   let draft;
   function render() {
@@ -10,6 +10,16 @@ export function createBundleEditor({getData,save,upload,fetchCover,esc}) {
     bindPlatformPicker(dialog.querySelector('[name="platform"]'),getData,draft.platform,esc,value=>draft.platform=value);
     dialog.querySelectorAll('[data-member]').forEach(row=>row.querySelectorAll('[data-key]').forEach(el=>el.oninput=()=>draft.contents[Number(row.dataset.member)][el.dataset.key]=el.value));
     dialog.querySelector('[data-action="close"]').onclick=()=>dialog.close();
+    if (getData().bundles.some(b=>b.id===draft.id)) {
+      const button=document.createElement('button');
+      button.type='button';button.className='button danger';button.textContent='Remove physical edition';
+      dialog.querySelector('.dialog-bottom').prepend(button);
+      button.onclick=async()=>{
+        button.disabled=true;
+        try {await remove(draft.id);dialog.close();}
+        catch(error){dialog.querySelector('#bundle-error').textContent=error.message;button.disabled=false;}
+      };
+    }
     dialog.querySelector('[data-action="add"]').onclick=()=>{draft.contents.push({gameId:'',label:''});render();};
     dialog.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{draft.contents.splice(Number(b.dataset.remove),1);render();});
     dialog.querySelectorAll('[data-remove-photo]').forEach(b=>b.onclick=()=>{draft.photos.splice(Number(b.dataset.removePhoto),1);render();});
