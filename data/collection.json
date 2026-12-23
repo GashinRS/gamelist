@@ -16243,6 +16243,53 @@
         "matchNote": "",
         "candidates": []
       }
+    },
+    {
+      "id": "ba9ce4d9-3d32-4614-a9cf-073c2ff3311d",
+      "title": "Silver Palace",
+      "section": "live-service",
+      "status": "playing",
+      "platform": "PC / iOS",
+      "startedOn": "",
+      "completedOn": "",
+      "playedStorefront": "",
+      "playtime": "",
+      "rating": null,
+      "notes": "",
+      "sources": {
+        "igdb": "https://www.igdb.com/games/silver-palace"
+      },
+      "cover": {
+        "src": "assets/igdb-343335-70aa57703101.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "copies": [],
+      "metadata": {
+        "igdb": {
+          "id": "343335",
+          "title": "Silver Palace",
+          "url": "https://www.igdb.com/games/silver-palace",
+          "summary": "Silver Palace is an open-world detective action-adventure RPG set in the sprawling Victorian-style metropolis of Silvernia, built upon the revolutionary element known as Silverium, which has fueled its industrial and social transformation. Players assume the role of a detective tasked with unraveling complex criminal conspiracies and uncovering hidden truths scattered throughout the city. The game seamlessly blends open-world exploration with dynamic real-time combat, featuring character switching, skill combos, and QTE-style finishers. Traversal options include horseback riding, aerial wire-grappling, and free-running across richly detailed environments. Silver Palace is built on Unreal Engine 5, delivering high-fidelity anime-inspired visuals and cinematic battle sequences. The title adopts a free-to-play model enhanced by gacha mechanics for character and gear progression.",
+          "released": "2026-12-14",
+          "developers": [
+            "Elementa"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Adventure"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-343335-70aa57703101.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-12-23T11:35:12.061Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
     }
   ],
   "bundles": [
@@ -26282,6 +26329,189 @@
         "vndb": null,
         "coverPolicy": "not-rated",
         "fetchedAt": "2026-09-28T16:24:39.437Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "24e7602b-ced8-4774-b116-ccfa12395dd2",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Fire Emblem Warriors — Regular Edition",
+      "editionType": "standard",
+      "platform": "Nintendo 3DS",
+      "region": "",
+      "language": "",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "Compatible with New Nintendo 3DS systems.",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "34bfdf99-88a2-4688-aa40-334bc4e56d7c",
+          "label": "Fire Emblem Warriors",
+          "sourceUrl": "https://www.igdb.com/games/fire-emblem-warriors"
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-26769-bce9cdaf58cb.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "26769",
+          "title": "Fire Emblem Warriors",
+          "url": "https://www.igdb.com/games/fire-emblem-warriors",
+          "summary": "\"Clash with legions of soldiers and fierce monsters as Marth, Xander, Corrin, and other Fire Emblem heroes unleashing over-the-top-powerful Dynasty Warriors-style moves. Take direct control of known and original Fire Emblem characters, issue them strategic commands in the midst of battle, pair up heroes to unleash stunning attacks, and more. Unlock new playable heroes, each with their own unique moves, special attacks, weapon types, and voiced dialogue in this large-scale action game from the Hyrule Warriors team.\"",
+          "released": "2017-09-28",
+          "developers": [
+            "Koei Tecmo Games",
+            "Omega Force",
+            "Team NINJA",
+            "Nintendo",
+            "Intelligent Systems"
+          ],
+          "genres": [
+            "Role-playing (RPG)",
+            "Simulator",
+            "Strategy",
+            "Tactical",
+            "Hack and slash/Beat 'em up"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-26769-bce9cdaf58cb.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-09-28T16:21:25.364Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "d2aa43e5-1fd5-4e87-a314-37dfeff9803a",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "Yakuza 0: Director’s Cut — Regular Edition",
+      "editionType": "standard",
+      "platform": "Nintendo Switch 2",
+      "region": "",
+      "language": "",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "Yakuza 0: Director’s Cut",
+          "sourceUrl": ""
+        }
+      ],
+      "cover": {
+        "src": "assets/igdb-338084-8fa3dea99ec3.jpg",
+        "publish": true,
+        "origin": "igdb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "338084",
+          "title": "Yakuza 0: Director's Cut",
+          "url": "https://www.igdb.com/games/yakuza-0-directors-cut",
+          "summary": "Yakuza 0: Director's Cut is the definitive edition of the critically acclaimed prequel to the Yakuza series.\n\nDirector's Cut content gives deeper insight into key incidents and character backstories with never-before-seen cutscenes and enhanced features like English and Chinese voiceovers, and multi-language text support. Plus, the Red Light Raid online multiplayer mode lets you join forces with friends and choose from 60 playable characters to take down hordes of enemies.",
+          "released": "2025-06-05",
+          "developers": [
+            "Sega",
+            "Ryu Ga Gotoku Studio"
+          ],
+          "genres": [
+            "Fighting",
+            "Role-playing (RPG)",
+            "Simulator",
+            "Hack and slash/Beat 'em up",
+            "Adventure"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-338084-8fa3dea99ec3.jpg"
+        },
+        "vndb": null,
+        "coverPolicy": "not-rated",
+        "fetchedAt": "2026-12-23T11:35:10.116Z",
+        "coverHidden": false,
+        "matchNote": "",
+        "candidates": []
+      }
+    },
+    {
+      "id": "c65333f6-d13a-4541-b8b2-dae5560fc02c",
+      "format": "physical",
+      "ownership": "owned",
+      "edition": "ANONYMOUS;CODE — SteelBook Launch Edition",
+      "editionType": "limited",
+      "platform": "Nintendo Switch",
+      "region": "",
+      "language": "",
+      "storefront": "",
+      "releaseUrl": "",
+      "notes": "Box contents:\n• Game cartridge\n• SteelBook case",
+      "photos": [],
+      "contents": [
+        {
+          "gameId": "",
+          "label": "ANONYMOUS;CODE",
+          "sourceUrl": ""
+        }
+      ],
+      "cover": {
+        "src": "assets/vndb-v17101-745ecee0f460.jpg",
+        "publish": true,
+        "origin": "vndb",
+        "sfwOverride": false
+      },
+      "metadata": {
+        "igdb": {
+          "id": "11776",
+          "title": "Anonymous;Code",
+          "url": "https://www.igdb.com/games/anonymous-code",
+          "summary": "This is the latest work by Steins;Gate creator Chiyomaru Shikura, in collaboration with returning staff from the Science Adventure Series.",
+          "released": "2022-07-28",
+          "developers": [
+            "MAGES.",
+            "Chiyomaru Studio",
+            "5pb.",
+            "Spike Chunsoft",
+            "Numskull Games"
+          ],
+          "genres": [
+            "Adventure",
+            "Visual Novel"
+          ],
+          "safety": "not-rated",
+          "cover": "assets/igdb-11776-7fca00060e78.jpg"
+        },
+        "vndb": {
+          "id": "v17101",
+          "title": "ANONYMOUS;CODE",
+          "url": "https://vndb.org/v17101",
+          "summary": "\"The fact that you've arrived here―rather, to this save point―at this moment in your life is nothing short of a miracle. It delights me to no end. Step through the stage's curtain; rip off the mask of the wizard who pulls the strings. Close the loop. Hack into God.\"\n\n——February 6, 2036 - Time, 15:28:15\n\nEvery computer on Earth overflowed past the maximum limit of the 4,294,967,295 seconds granted within the Digital Standard Clock that had been ticking away since 1900, leading to the worst-case scenario: all Defense-Attack Systems throughout the world majorly malfunctioning. Military satellites roared like Hammers of God as they showered instant devastation upon the world's major cities. New York, London, Shanghai, Moscow, and Shinjuku. This large-scale disaster came to be known as \"Sad Morning.\"  Was this simply judgment being handed down onto mankind? If so, then who could that judge be? Or instead, could this merely be the preface to a far greater calamity...? \n\nThe curtains to the story of Anonymous;Code rise during an unsettling series of events set in Nakano, Tokyo - Year 2037.",
+          "released": "2022-07-28",
+          "developers": [
+            "MAGES.",
+            "M2 Co., Ltd."
+          ],
+          "genres": [
+            "Visual novel"
+          ],
+          "safety": "safe",
+          "cover": "assets/vndb-v17101-745ecee0f460.jpg"
+        },
+        "coverPolicy": "safe",
+        "fetchedAt": "2026-12-23T11:35:11.778Z",
         "coverHidden": false,
         "matchNote": "",
         "candidates": []
