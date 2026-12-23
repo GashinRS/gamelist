@@ -11,6 +11,16 @@ import { existingPlatforms, bindPlatformPicker } from '../web/platform-picker.js
 import { removeBacklogGame } from '../scripts/backlog.mjs';
 import { dateValue } from '../web/date-picker.js';
 
+test('multiple played platforms survive saves and count once under each platform', () => {
+  const game=cleanGame({title:'Silver Palace',section:'live-service',status:'playing',platform:'PC / iOS'});
+  assert.deepEqual(game.playedPlatforms,['PC','Mobile']);
+  assert.equal(game.platform,'PC');
+  assert.deepEqual(statistics([game]).platforms,[['Mobile',1],['PC',1]]);
+  assert.deepEqual(cleanGame({...game,playedPlatforms:['PC','Mobile','PC']}).playedPlatforms,['PC','Mobile']);
+  assert.deepEqual(cleanGame({...game,playedPlatforms:[]}).playedPlatforms,[]);
+  assert.deepEqual(statistics([{...game,status:'backlog'}]).platforms,[]);
+});
+
 test('date selectors preserve optional month and day through validation', () => {
   for (const [parts,expected] of [
     [['2026','',''],'2026'], [['2026','12',''],'2026-12'],

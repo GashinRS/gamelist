@@ -56,6 +56,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2020-07-12",
       "playedStorefront": "",
@@ -104,6 +107,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2022-04-26",
       "playedStorefront": "",
@@ -155,6 +161,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2018-07-06",
       "playedStorefront": "",
@@ -222,6 +231,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2020",
       "playedStorefront": "",
@@ -284,6 +296,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -346,6 +361,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-07",
       "playedStorefront": "",
@@ -410,6 +428,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -465,6 +486,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "2019-05",
       "playedStorefront": "",
@@ -519,6 +543,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -566,6 +593,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2020-06-29",
       "playedStorefront": "",
@@ -659,6 +689,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -712,6 +745,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -758,6 +794,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "2025-09",
       "completedOn": "2025-10-04",
       "playedStorefront": "",
@@ -829,6 +868,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "2025-12-18",
       "completedOn": "2026-01-01",
       "playedStorefront": "",
@@ -908,6 +950,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -956,6 +1001,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-05-12",
       "playedStorefront": "Steam",
@@ -1007,6 +1055,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2013",
       "playedStorefront": "",
@@ -1055,6 +1106,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -1102,6 +1156,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -1149,6 +1206,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2017-01-04",
       "playedStorefront": "",
@@ -1215,6 +1275,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-10-05",
       "completedOn": "2025-10-10",
       "playedStorefront": "Steam",
@@ -1265,6 +1328,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2017-11-01",
       "playedStorefront": "",
@@ -1344,6 +1410,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2017-08-07",
       "playedStorefront": "",
@@ -1410,6 +1479,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -1452,6 +1524,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2017-12-21",
       "playedStorefront": "",
@@ -1516,6 +1591,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-08",
       "completedOn": "2025-09-07",
       "playedStorefront": "",
@@ -1598,6 +1676,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -1650,6 +1731,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Emulated",
+      "playedPlatforms": [
+        "Emulated"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -1707,6 +1791,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-06-03",
       "playedStorefront": "",
@@ -1756,6 +1843,9 @@
       "section": "live-service",
       "status": "playing",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -1807,6 +1897,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2018-02-02",
       "playedStorefront": "",
@@ -1861,6 +1954,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -1927,6 +2023,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016-06",
       "playedStorefront": "",
@@ -1993,6 +2092,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -2059,6 +2161,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -2109,6 +2214,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Emulated",
+      "playedPlatforms": [
+        "Emulated"
+      ],
       "startedOn": "2026-03",
       "completedOn": "2026-04-12",
       "playedStorefront": "",
@@ -2159,6 +2267,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2020-03-01",
       "playedStorefront": "",
@@ -2211,6 +2322,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2021",
       "playedStorefront": "Steam",
@@ -2260,6 +2374,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -2312,6 +2429,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -2358,6 +2478,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -2407,6 +2530,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -2454,6 +2580,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-03-31",
       "playedStorefront": "Steam",
@@ -2518,6 +2647,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -2573,6 +2705,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "2025-06",
       "completedOn": "2025-07-01",
       "playedStorefront": "",
@@ -2638,6 +2773,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -2689,6 +2827,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2019-04-19",
       "playedStorefront": "",
@@ -2739,6 +2880,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -2788,6 +2932,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -2836,6 +2983,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2022-07",
       "playedStorefront": "Steam",
@@ -2861,6 +3011,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2020-11-18",
       "playedStorefront": "",
@@ -2907,6 +3060,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2018-09-02",
       "playedStorefront": "",
@@ -2970,6 +3126,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2018-11-03",
       "playedStorefront": "",
@@ -3035,6 +3194,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-02-04",
       "playedStorefront": "Steam",
@@ -3100,6 +3262,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2021-12-26",
       "playedStorefront": "Steam",
@@ -3201,6 +3366,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2013",
       "playedStorefront": "",
@@ -3248,6 +3416,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -3297,6 +3468,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -3346,6 +3520,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -3394,6 +3571,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019",
       "playedStorefront": "",
@@ -3459,6 +3639,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019-01",
       "playedStorefront": "",
@@ -3525,6 +3708,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo DS",
+      "playedPlatforms": [
+        "Nintendo DS"
+      ],
       "startedOn": "",
       "completedOn": "2011",
       "playedStorefront": "",
@@ -3574,6 +3760,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2012",
       "playedStorefront": "",
@@ -3622,6 +3811,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2022-07-18",
       "playedStorefront": "",
@@ -3686,6 +3878,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2024-03-28",
       "playedStorefront": "",
@@ -3750,6 +3945,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2024-03-28",
       "playedStorefront": "",
@@ -3809,6 +4007,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-05-11",
       "playedStorefront": "Steam",
@@ -3872,6 +4073,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -3935,6 +4139,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-07-31",
       "playedStorefront": "",
@@ -4000,6 +4207,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-07-31",
       "playedStorefront": "",
@@ -4048,6 +4258,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -4113,6 +4326,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-10",
       "playedStorefront": "",
@@ -4178,6 +4394,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2018-03-10",
       "playedStorefront": "",
@@ -4227,6 +4446,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016-06",
       "playedStorefront": "",
@@ -4292,6 +4514,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -4339,6 +4564,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -4387,6 +4615,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2021-08-06",
       "playedStorefront": "",
@@ -4451,6 +4682,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -4516,6 +4750,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2012",
       "playedStorefront": "",
@@ -4581,6 +4818,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -4630,6 +4870,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -4686,6 +4929,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -4736,6 +4982,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014-11-23",
       "playedStorefront": "",
@@ -4802,6 +5051,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -4849,6 +5101,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-04-05",
       "playedStorefront": "",
@@ -4913,6 +5168,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-07-05",
       "playedStorefront": "",
@@ -4963,6 +5221,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -5011,6 +5272,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -5059,6 +5323,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016-12",
       "playedStorefront": "",
@@ -5110,6 +5377,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -5157,6 +5427,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-11",
       "playedStorefront": "",
@@ -5208,6 +5481,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014-01",
       "playedStorefront": "",
@@ -5274,6 +5550,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -5321,6 +5600,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -5388,6 +5670,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2025-09-30",
       "playedStorefront": "",
@@ -5435,6 +5720,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2022-02-07",
       "playedStorefront": "Steam",
@@ -5484,6 +5772,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -5534,6 +5825,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-08-15",
       "playedStorefront": "Steam",
@@ -5598,6 +5892,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -5649,6 +5946,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2026-01",
       "completedOn": "2026-02-19",
       "playedStorefront": "Steam",
@@ -5713,6 +6013,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2017",
       "playedStorefront": "",
@@ -5765,6 +6068,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2017-12-28",
       "playedStorefront": "",
@@ -5847,6 +6153,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -5897,6 +6206,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019",
       "playedStorefront": "",
@@ -5944,6 +6256,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -5993,6 +6308,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -6057,6 +6375,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018",
       "playedStorefront": "",
@@ -6106,6 +6427,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation 4",
+      "playedPlatforms": [
+        "PlayStation 4"
+      ],
       "startedOn": "",
       "completedOn": "2019-03-05",
       "playedStorefront": "",
@@ -6170,6 +6494,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -6220,6 +6547,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2023-12",
       "playedStorefront": "",
@@ -6270,6 +6600,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2021-08-23",
       "playedStorefront": "",
@@ -6334,6 +6667,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2021-08-07",
       "playedStorefront": "",
@@ -6398,6 +6734,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "2026-03-09",
       "completedOn": "2026-04-02",
       "playedStorefront": "",
@@ -6479,6 +6818,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-09",
       "completedOn": "2025-09-11",
       "playedStorefront": "Steam",
@@ -6544,6 +6886,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2023-12-23",
       "playedStorefront": "Steam",
@@ -6604,6 +6949,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-08-25",
       "completedOn": "2025-08-31",
       "playedStorefront": "",
@@ -6667,6 +7015,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2018",
       "completedOn": "2025-08-13",
       "playedStorefront": "",
@@ -6716,6 +7067,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-08-16",
       "completedOn": "2025-08-20",
       "playedStorefront": "",
@@ -6765,6 +7119,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-08-22",
       "completedOn": "2025-08-25",
       "playedStorefront": "",
@@ -6813,6 +7170,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -6863,6 +7223,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -6929,6 +7292,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -6996,6 +7362,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -7046,6 +7415,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -7093,6 +7465,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -7158,6 +7533,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -7224,6 +7602,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2025-08",
       "completedOn": "2026",
       "playedStorefront": "",
@@ -7272,6 +7653,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2014",
       "playedStorefront": "",
@@ -7320,6 +7704,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "2026-01-02",
       "completedOn": "2026-01-03",
       "playedStorefront": "Physical",
@@ -7398,6 +7785,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2021-07-03",
       "playedStorefront": "",
@@ -7464,6 +7854,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -7512,6 +7905,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2017-08",
       "playedStorefront": "",
@@ -7598,6 +7994,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2013",
       "playedStorefront": "",
@@ -7643,6 +8042,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2015",
       "playedStorefront": "",
@@ -7691,6 +8093,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-09-24",
       "playedStorefront": "Steam",
@@ -7775,6 +8180,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2024-10-04",
       "playedStorefront": "Steam",
@@ -7875,6 +8283,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2022-12-27",
       "playedStorefront": "Steam",
@@ -7962,6 +8373,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019-04-11",
       "playedStorefront": "",
@@ -8012,6 +8426,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019-08-04",
       "playedStorefront": "",
@@ -8080,6 +8497,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -8151,6 +8571,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2026-05-23",
       "completedOn": "2026-06-05",
       "playedStorefront": "",
@@ -8287,6 +8710,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "2025-06",
       "completedOn": "2025-06-23",
       "playedStorefront": "",
@@ -8337,6 +8763,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -8385,6 +8814,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -8434,6 +8866,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2024-07-13",
       "playedStorefront": "",
@@ -8502,6 +8937,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2016",
       "playedStorefront": "",
@@ -8549,6 +8987,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2019-07-07",
       "playedStorefront": "",
@@ -8628,6 +9069,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018-02-15",
       "playedStorefront": "",
@@ -8691,6 +9135,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2018-10-25",
       "playedStorefront": "",
@@ -8754,6 +9201,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2022-09",
       "playedStorefront": "",
@@ -8818,6 +9268,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2023-04-28",
       "playedStorefront": "",
@@ -8866,6 +9319,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "2017-11-09",
       "playedStorefront": "",
@@ -8917,6 +9373,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Emulated",
+      "playedPlatforms": [
+        "Emulated"
+      ],
       "startedOn": "",
       "completedOn": "2022-06",
       "playedStorefront": "",
@@ -8980,6 +9439,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "2025-03-21",
       "completedOn": "2025-03-30",
       "playedStorefront": "",
@@ -9057,6 +9519,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "2021-07",
       "playedStorefront": "",
@@ -9120,6 +9585,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "2020-08-13",
       "playedStorefront": "",
@@ -9169,6 +9637,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2018-07-14",
       "playedStorefront": "",
@@ -9252,6 +9723,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "2019-04-19",
       "playedStorefront": "",
@@ -9301,6 +9775,9 @@
       "section": "live-service",
       "status": "playing",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9349,6 +9826,9 @@
       "section": "live-service",
       "status": "playing",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9397,6 +9877,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9445,6 +9928,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9493,6 +9979,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9541,6 +10030,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9607,6 +10099,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9657,6 +10152,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9708,6 +10206,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9758,6 +10259,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9824,6 +10328,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "2020-07-03",
       "completedOn": "2026-11-19",
       "playedStorefront": "",
@@ -9909,6 +10416,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -9977,6 +10487,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10034,6 +10547,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10087,6 +10603,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch 2",
+      "playedPlatforms": [
+        "Nintendo Switch 2"
+      ],
       "startedOn": "2026-09-17",
       "completedOn": "2026-12-21",
       "playedStorefront": "",
@@ -10138,6 +10657,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10184,6 +10706,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10238,6 +10763,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch 2",
+      "playedPlatforms": [
+        "Nintendo Switch 2"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10289,6 +10817,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10337,6 +10868,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10382,6 +10916,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10441,6 +10978,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10489,6 +11029,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10545,6 +11088,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10598,6 +11144,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10650,6 +11199,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PlayStation 4",
+      "playedPlatforms": [
+        "PlayStation 4"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10698,6 +11250,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo DS",
+      "playedPlatforms": [
+        "Nintendo DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10723,6 +11278,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10774,6 +11332,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10822,6 +11383,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10847,6 +11411,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10897,6 +11464,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10945,6 +11515,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo 3DS",
+      "playedPlatforms": [
+        "Nintendo 3DS"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -10993,6 +11566,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11042,6 +11618,9 @@
       "section": "live-service",
       "status": "retired",
       "platform": "Mobile",
+      "playedPlatforms": [
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11094,6 +11673,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11144,6 +11726,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11196,6 +11781,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11242,6 +11828,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11288,6 +11875,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11334,6 +11922,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11381,6 +11970,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11422,6 +12012,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11468,6 +12059,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11514,6 +12106,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11560,6 +12153,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11606,6 +12200,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11652,6 +12247,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11698,6 +12294,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11746,6 +12343,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11792,6 +12390,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11838,6 +12437,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11885,6 +12485,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11926,6 +12527,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -11972,6 +12574,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12019,6 +12622,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12065,6 +12669,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12111,6 +12716,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12179,6 +12785,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12220,6 +12827,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12268,6 +12876,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12319,6 +12928,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12369,6 +12979,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12419,6 +13030,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12475,6 +13087,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12524,6 +13137,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12574,6 +13188,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12623,6 +13238,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12671,6 +13287,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12721,6 +13338,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12769,6 +13387,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12817,6 +13436,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12867,6 +13487,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12913,6 +13534,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -12959,6 +13581,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13000,6 +13623,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13046,6 +13670,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13092,6 +13717,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13139,6 +13765,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13185,6 +13812,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13231,6 +13859,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13277,6 +13906,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13326,6 +13956,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13376,6 +14007,9 @@
       "section": "games",
       "status": "dropped",
       "platform": "PC",
+      "playedPlatforms": [
+        "PC"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13424,6 +14058,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13529,6 +14164,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13570,6 +14206,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13589,6 +14226,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13608,6 +14246,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13627,6 +14266,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13646,6 +14286,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13665,6 +14306,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13684,6 +14326,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13703,6 +14346,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13722,6 +14366,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13768,6 +14413,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13828,6 +14474,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13877,6 +14524,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13941,6 +14589,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -13987,6 +14636,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14038,6 +14688,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14084,6 +14735,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14140,6 +14792,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14186,6 +14839,9 @@
       "section": "games",
       "status": "completed",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14231,6 +14887,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14278,6 +14935,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14324,6 +14982,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14371,6 +15030,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14412,6 +15072,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14453,6 +15114,9 @@
       "section": "games",
       "status": "playing",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14502,6 +15166,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14563,6 +15228,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14621,6 +15287,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14684,6 +15351,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14706,6 +15374,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14754,6 +15423,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14799,6 +15469,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14847,6 +15518,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14893,6 +15565,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -14939,6 +15612,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch 2",
+      "playedPlatforms": [
+        "Nintendo Switch 2"
+      ],
       "startedOn": "2026-11-09",
       "completedOn": "2026-11-16",
       "playedStorefront": "",
@@ -14999,6 +15675,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15045,6 +15722,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15091,6 +15769,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15136,6 +15815,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15177,6 +15857,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15223,6 +15904,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch 2",
+      "playedPlatforms": [
+        "Nintendo Switch 2"
+      ],
       "startedOn": "2026-11-16",
       "completedOn": "2026-11-17",
       "playedStorefront": "",
@@ -15284,6 +15968,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15303,6 +15988,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15349,6 +16035,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15397,6 +16084,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15461,6 +16149,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15507,6 +16196,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch 2",
+      "playedPlatforms": [
+        "Nintendo Switch 2"
+      ],
       "startedOn": "2026-11-19",
       "completedOn": "2026-11-20",
       "playedStorefront": "",
@@ -15551,6 +16243,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15597,6 +16290,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15644,6 +16338,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15690,6 +16385,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15737,6 +16433,9 @@
       "section": "games",
       "status": "playing",
       "platform": "PlayStation Vita",
+      "playedPlatforms": [
+        "PlayStation Vita"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15783,6 +16482,9 @@
       "section": "games",
       "status": "completed",
       "platform": "Nintendo Switch",
+      "playedPlatforms": [
+        "Nintendo Switch"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15831,6 +16533,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15887,6 +16590,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15931,6 +16635,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15950,6 +16655,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -15997,6 +16703,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -16046,6 +16753,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -16092,6 +16800,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -16138,6 +16847,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -16184,6 +16894,7 @@
       "section": "games",
       "status": "backlog",
       "platform": "",
+      "playedPlatforms": [],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",
@@ -16249,7 +16960,11 @@
       "title": "Silver Palace",
       "section": "live-service",
       "status": "playing",
-      "platform": "PC / iOS",
+      "platform": "PC",
+      "playedPlatforms": [
+        "PC",
+        "Mobile"
+      ],
       "startedOn": "",
       "completedOn": "",
       "playedStorefront": "",

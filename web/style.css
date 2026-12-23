@@ -31,3 +31,4 @@
 
 #profile-editor .dialog-top{position:sticky;top:0;z-index:3;background:var(--bg)}
 .partial-date{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px}.partial-date select{min-width:0;width:100%}
+.played-platform-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.played-platform-picker .check-label{margin:0}

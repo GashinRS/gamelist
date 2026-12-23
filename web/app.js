@@ -4,7 +4,7 @@ import { platformOptions, bindPlatformPicker } from './platform-picker.js';
 import { createBundleEditor } from './bundle-editor.js';
 import { profileHTML, defaultGuide, favoriteCategories } from './profile.js';
 import { physicalCopies, physicalEntries, editionGroup, ownershipBadges, gamePhysicalOwnership, findIncludedGame } from './physical.js';
-import { sectionOf, statusesFor, regularStatuses, liveStatuses, compareGames, platforms as allowedPlatforms, playtimeSeconds } from './collection-model.js';
+import { sectionOf, statusesFor, regularStatuses, liveStatuses, compareGames, playedPlatforms, platforms as allowedPlatforms, playtimeSeconds } from './collection-model.js';
 const select = s => document.querySelector(s);
 const selectAll = s => [...document.querySelectorAll(s)];
 const labels = { all: 'All games', ...regularStatuses, ...liveStatuses };
@@ -57,20 +57,20 @@ function render() {
     render();
   });
   const platform = routePlatform ?? select('#platform').value;
-  const platforms = [...new Set(collection.flatMap(g => [g.platform || 'Not recorded', ...g.copies.map(c => c.platform)]).filter(Boolean))].sort();
+  const platforms = [...new Set(collection.flatMap(g => [...(playedPlatforms(g).length ? playedPlatforms(g) : ['Not recorded']), ...g.copies.map(c => c.platform)]).filter(Boolean))].sort();
   select('#platform').innerHTML = '<option value="all">All platforms</option>' + platforms.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
   select('#platform').value = platforms.includes(platform) ? platform : 'all';
   const query = normalizeSearch(select('#search').value);
   let games = collection.filter(g => (status === 'all' || g.status === status)
     && (!query || normalizeSearch(`${g.title} ${g.notes} ${g.copies.map(c => c.edition).join(' ')}`).includes(query))
-    && (select('#platform').value === 'all' || (g.platform || 'Not recorded') === select('#platform').value) && (scoreFilter===null || g.rating!=null && Math.round(g.rating)===scoreFilter));
+    && (select('#platform').value === 'all' || (playedPlatforms(g).length ? playedPlatforms(g) : ['Not recorded']).includes(select('#platform').value)) && (scoreFilter===null || g.rating!=null && Math.round(g.rating)===scoreFilter));
   const sort = select('#sort').value;
   const compare = compareGames(sort);
   games.sort((a,b) => (live ? Number(b.status === 'playing') - Number(a.status === 'playing') : 0) || compare(a,b));
   select('#result-count').textContent = `${games.length} ${games.length === 1 ? 'game' : 'games'}${games.length !== collection.length ? ` of ${collection.length}` : ''}`;
   select('#shelf').className = 'shelf'; select('#shelf').hidden = view === 'list'; select('#list-table').hidden = view !== 'list';
   renderList(games, sort);
-  select('#shelf').innerHTML = games.map(g => `<button class="game-card" data-game="${esc(g.id)}" aria-label="View ${esc(g.title)}">${cover(g)}<span class="card-title">${esc(g.title)}</span><span class="card-meta"><span>${esc(g.platform || 'Platform not recorded')}</span><span class="status-chip" data-status="${esc(g.status)}">${labels[g.status]}</span></span></button>`).join('');
+  select('#shelf').innerHTML = games.map(g => `<button class="game-card" data-game="${esc(g.id)}" aria-label="View ${esc(g.title)}">${cover(g)}<span class="card-title">${esc(g.title)}</span><span class="card-meta"><span>${esc(playedPlatforms(g).join(' / ') || 'Platform not recorded')}</span><span class="status-chip" data-status="${esc(g.status)}">${labels[g.status]}</span></span></button>`).join('');
   selectAll('[data-game]').forEach(b => b.onclick = () => { location.hash = `section=${section}&game=${encodeURIComponent(b.dataset.game)}`; });
   select('#empty').hidden = games.length > 0;
   if (!data.games.length) {
@@ -172,7 +172,7 @@ function renderList(games, sort) {
   const ascending = key => key === 'title' ? sort === 'title' : sort.endsWith('-asc');
   const head = ([key,label]) => '<th scope="col" aria-sort="none"><button type="button" data-sort-column="' + key + '">' + label + (active(key) ? ascending(key) ? ' ↑' : ' ↓' : ' ↕') + '</button></th>';
   const duration = g => { const seconds = playtimeSeconds(g.playtime); return seconds == null ? '—' : Math.floor(seconds/3600).toLocaleString() + 'h ' + Math.floor(seconds%3600/60) + 'm'; };
-  select('#list-table').innerHTML = '<table class="game-table"><caption class="sr-only">Games. Click a column heading to sort; click it again to reverse.</caption><thead><tr>' + head(columns[0]) + '<th scope="col">Platform</th><th scope="col">Status</th>' + columns.slice(1).map(head).join('') + '</tr></thead><tbody>' + games.map(g => '<tr><td><button type="button" class="list-game" data-game="' + esc(g.id) + '">' + cover(g) + '<span>' + esc(g.title) + '</span></button></td><td>' + esc(g.platform || '—') + '</td><td class="status-chip" data-status="' + esc(g.status) + '">' + labels[g.status] + '</td><td class="numeric">' + (g.rating == null ? '—' : esc(g.rating)) + '</td><td class="numeric">' + duration(g) + '</td>' + (!live ? '<td class="numeric">' + esc(g.completedOn || '—') + '</td>' : '') + '</tr>').join('') + '</tbody></table>';
+  select('#list-table').innerHTML = '<table class="game-table"><caption class="sr-only">Games. Click a column heading to sort; click it again to reverse.</caption><thead><tr>' + head(columns[0]) + '<th scope="col">Platform</th><th scope="col">Status</th>' + columns.slice(1).map(head).join('') + '</tr></thead><tbody>' + games.map(g => '<tr><td><button type="button" class="list-game" data-game="' + esc(g.id) + '">' + cover(g) + '<span>' + esc(g.title) + '</span></button></td><td>' + esc(playedPlatforms(g).join(' / ') || '—') + '</td><td class="status-chip" data-status="' + esc(g.status) + '">' + labels[g.status] + '</td><td class="numeric">' + (g.rating == null ? '—' : esc(g.rating)) + '</td><td class="numeric">' + duration(g) + '</td>' + (!live ? '<td class="numeric">' + esc(g.completedOn || '—') + '</td>' : '') + '</tr>').join('') + '</tbody></table>';
   selectAll('[data-sort-column]').forEach(button => button.closest('th').setAttribute('aria-sort',
     active(button.dataset.sortColumn) ? ascending(button.dataset.sortColumn) ? 'ascending' : 'descending' : 'none'));
   selectAll('[data-sort-column]').forEach(button => button.onclick = () => {
@@ -192,7 +192,7 @@ function detail() {
   if (section === 'physical' && copyId) { const copy = g.copies.find(c=>c.id===copyId && c.format==='physical'); if (copy) { physicalDetail(g, copy); return; } }
   const ownership=gamePhysicalOwnership(g,data.bundles);
   const copies=ownership.copies;
-  select('#detail-content').innerHTML = `<div class="detail-hero">${cover(g)}<div><div class="detail-tags"><span class="pill status-chip" data-status="${esc(g.status)}">${labels[g.status]}</span>${g.platform ? `<span class="pill">${esc(g.platform)}</span>` : ''}</div><h2>${esc(g.title)}</h2>${g.startedOn ? `<p class="muted">Started ${esc(g.startedOn)}</p>` : ''}${sectionOf(g) !== 'live-service' && g.completedOn ? `<p class="muted">Completed ${esc(g.completedOn)}</p>` : ''}${g.rating != null ? `<p>★ ${g.rating} <span class="muted">/ 10</span></p>` : ''}<div class="source-links">${Object.entries(g.sources).filter(([name, url]) => name !== 'hltb' && safeLink(url)).map(([name, url]) => `<a href="${esc(url)}" target="_blank" rel="noreferrer">${name === 'hltb' ? 'HowLongToBeat' : name.toUpperCase()} ↗</a>`).join('')}</div>${token ? '<button id="edit-current" class="button primary">Edit game</button>' : ''}</div></div><div class="detail-body">${g.notes ? `<p>${esc(g.notes)}</p>` : ''}<h3>Physical copies <span class="muted">/ ${copies.length}</span></h3>${!copies.length ? '<p class="muted">No standalone physical copies recorded.</p>' : copies.map(c => `<article class="copy-card"><span class="eyebrow">${esc(c.format)}${c.platform ? ` / ${esc(c.platform)}` : ''}</span><h4><a href="${c.editionId?'#section=physical&bundle='+encodeURIComponent(c.editionId):'#section=physical&game='+encodeURIComponent(g.id)+'&copy='+encodeURIComponent(c.id)}">${esc(c.edition)}</a></h4><p>${[c.region, c.language, c.storefront].filter(Boolean).map(esc).join(' · ')}</p>${c.notes ? `<p class="edition-notes">${esc(c.notes)}</p>` : ''}${safeLink(c.releaseUrl) ? `<a class="small" href="${esc(c.releaseUrl)}" target="_blank" rel="noreferrer">Release details ↗</a>` : ''}<div class="photo-grid">${c.photos.filter(p => p.publish).map(p => `<button data-photo="${esc(p.src)}" data-caption="${esc(p.caption)}"><img src="${esc(p.src)}" loading="lazy" alt="${esc(p.caption || c.edition)}"><span>${esc(p.caption)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
+  select('#detail-content').innerHTML = `<div class="detail-hero">${cover(g)}<div><div class="detail-tags"><span class="pill status-chip" data-status="${esc(g.status)}">${labels[g.status]}</span>${g.platform ? `<span class="pill">${esc(playedPlatforms(g).join(' / '))}</span>` : ''}</div><h2>${esc(g.title)}</h2>${g.startedOn ? `<p class="muted">Started ${esc(g.startedOn)}</p>` : ''}${sectionOf(g) !== 'live-service' && g.completedOn ? `<p class="muted">Completed ${esc(g.completedOn)}</p>` : ''}${g.rating != null ? `<p>★ ${g.rating} <span class="muted">/ 10</span></p>` : ''}<div class="source-links">${Object.entries(g.sources).filter(([name, url]) => name !== 'hltb' && safeLink(url)).map(([name, url]) => `<a href="${esc(url)}" target="_blank" rel="noreferrer">${name === 'hltb' ? 'HowLongToBeat' : name.toUpperCase()} ↗</a>`).join('')}</div>${token ? '<button id="edit-current" class="button primary">Edit game</button>' : ''}</div></div><div class="detail-body">${g.notes ? `<p>${esc(g.notes)}</p>` : ''}<h3>Physical copies <span class="muted">/ ${copies.length}</span></h3>${!copies.length ? '<p class="muted">No standalone physical copies recorded.</p>' : copies.map(c => `<article class="copy-card"><span class="eyebrow">${esc(c.format)}${c.platform ? ` / ${esc(c.platform)}` : ''}</span><h4><a href="${c.editionId?'#section=physical&bundle='+encodeURIComponent(c.editionId):'#section=physical&game='+encodeURIComponent(g.id)+'&copy='+encodeURIComponent(c.id)}">${esc(c.edition)}</a></h4><p>${[c.region, c.language, c.storefront].filter(Boolean).map(esc).join(' · ')}</p>${c.notes ? `<p class="edition-notes">${esc(c.notes)}</p>` : ''}${safeLink(c.releaseUrl) ? `<a class="small" href="${esc(c.releaseUrl)}" target="_blank" rel="noreferrer">Release details ↗</a>` : ''}<div class="photo-grid">${c.photos.filter(p => p.publish).map(p => `<button data-photo="${esc(p.src)}" data-caption="${esc(p.caption)}"><img src="${esc(p.src)}" loading="lazy" alt="${esc(p.caption || c.edition)}"><span>${esc(p.caption)}</span></button>`).join('')}</div></article>`).join('')}</div>`;
   const ownedBundles = ownership.bundles;
   if(ownedBundles.length){ const box=document.createElement('section');box.className='owned-bundles';box.innerHTML='<h3>Included in owned bundles</h3>'+ownedBundles.map(b=>`<p><a href="#section=physical&bundle=${encodeURIComponent(b.id)}">${esc(b.edition)}</a> <br><span class="muted small">${esc(b.platform)} · ${b.contents.length} included ${b.contents.length===1?'game':'games'}</span></p>`).join('');select('#detail-content .detail-body').append(box);const noCopies=select('#detail-content .detail-body > p');if(noCopies?.textContent.startsWith('No standalone physical copies recorded.'))noCopies.textContent='No standalone copies recorded.';}
   const primaryMetadata = g.metadata?.vndb || g.metadata?.igdb;
@@ -218,7 +218,7 @@ function openEditor(game) {
   select('#editor-title').textContent = game ? 'EDIT GAME' : 'ADD A GAME';
   select('#remove-backlog').hidden = !game || game.status !== 'backlog' || sectionOf(game) !== 'games';
   const form = select('#game-form');
-  form.elements.platform.innerHTML = '<option value="">Not recorded</option>' + allowedPlatforms.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+  select('#played-platform-picker').innerHTML = allowedPlatforms.map(p => '<label class="check-label"><input type="checkbox" value="'+esc(p)+'" '+(playedPlatforms(draft).includes(p)?'checked':'')+'>'+esc(p)+'</label>').join('');
   draft.section = game ? sectionOf(game) : section === 'live-service' ? section : 'games';
   if (!game) draft.status = section === 'live-service' ? 'playing' : section === 'physical' ? 'backlog' : 'completed';
   form.elements.section.value = draft.section;
@@ -233,6 +233,8 @@ function collectDraft() {
   const form = select('#game-form');
   draft.section = form.elements.section.value;
   for (const key of ['title', 'status', 'platform', 'startedOn', 'completedOn', 'notes', 'playedStorefront']) draft[key] = form.elements[key].value;
+  draft.playedPlatforms = [...select('#played-platform-picker').querySelectorAll('input:checked')].map(input=>input.value);
+  draft.platform = draft.playedPlatforms[0] || '';
   const enteredTime = form.elements.playtime.value.trim();
   const previousMinutes = (draft.playtime || '').split(':').slice(0, 2).join(':');
   if (enteredTime !== previousMinutes) draft.playtime = enteredTime ? enteredTime + ':00' : '';

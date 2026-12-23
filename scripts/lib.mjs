@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir, rename, copyFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
-import { sectionOf, statusesFor, platforms, normalizePlatform } from '../web/collection-model.js';
+import { sectionOf, statusesFor, platforms, normalizePlatform, playedPlatforms } from '../web/collection-model.js';
 import { defaultGuide } from '../web/profile.js';
 import { editionGroup } from '../web/physical.js';
 
@@ -50,7 +50,9 @@ export function cleanGame(input) {
   if (input.section != null && !['games', 'live-service'].includes(input.section)) throw new Error('Invalid collection section.');
   if (input.status === 'wishlist') input = {...input, status:'backlog'};
   const section = sectionOf(input);
-  const platform = normalizePlatform(input.platform);
+  const selectedPlatforms = playedPlatforms(input);
+  const platform = selectedPlatforms[0] || '';
+  if (selectedPlatforms.some(p => !platforms.includes(p))) throw new Error('Choose platforms from the Played on list.');
   if (platform && !platforms.includes(platform)) throw new Error('Choose a platform from the Played on list.');
   if (!Object.hasOwn(statusesFor(section), input.status)) throw new Error(`Invalid status for ${title}.`);
   const copies = (Array.isArray(input.copies) ? input.copies : []).filter(c => c.format !== 'digital').map(c => {
@@ -76,7 +78,7 @@ export function cleanGame(input) {
   for (const key of ['hltb', 'igdb', 'vndb']) if (safeURL(input.sources?.[key])) sources[key] = safeURL(input.sources[key]);
   return {
     id: string(input.id, 100) || uid(), title, section, status: input.status,
-    platform,
+    platform, playedPlatforms: selectedPlatforms,
     startedOn: normalizeDate(input.startedOn),
     completedOn: normalizeDate(input.completedOn),
     playedStorefront: string(input.playedStorefront, 100),
